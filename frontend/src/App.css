@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Vos styles personnalisés */
+.App {
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.afro-caribbean-theme {
+  font-family: 'Inter', 'Montserrat', sans-serif;
+  color: #1A1A1A;
+}
+
+/* Couleurs personnalisées */
+.bg-orange-500 {
+  background-color: #E8482B;
+}
+
+.bg-orange-600 {
+  background-color: #C43A20;
+}
+
+.text-orange-600 {
+  color: #E8482B;
+}
+
+.hover\:bg-orange-600:hover {
+  background-color: #C43A20;
+}
+
+.hover\:bg-orange-700:hover {
+  background-color: #A32E18;
+}
